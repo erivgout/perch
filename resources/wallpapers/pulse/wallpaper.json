@@ -1,0 +1,27 @@
+{
+  "name": "Pulse",
+  "author": "Perch",
+  "description": "A glowing ring or horizon that dances to whatever is playing, and breathes slowly when it is quiet.",
+  "version": "1.0.0",
+  "type": "web",
+  "entry": "index.html",
+  "preview": "preview.png",
+  "audio": true,
+  "properties": {
+    "style": {
+      "type": "select",
+      "label": "Style",
+      "default": "ring",
+      "options": [
+        { "value": "ring", "label": "Ring" },
+        { "value": "horizon", "label": "Horizon" }
+      ]
+    },
+    "sensitivity": { "type": "slider", "label": "Sensitivity", "default": 1, "min": 0.2, "max": 3, "step": 0.05 },
+    "idle": { "type": "bool", "label": "Breathe when quiet", "default": true },
+    "motes": { "type": "bool", "label": "Floating motes", "default": true },
+    "colorA": { "type": "color", "label": "Colour 1", "default": "#4fe3ff" },
+    "colorB": { "type": "color", "label": "Colour 2", "default": "#a86bff" },
+    "background": { "type": "color", "label": "Background", "default": "#05060c" }
+  }
+}

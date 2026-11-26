@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daylight</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1020; }
+  canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+  #clock {
+    position: fixed; right: 5vw; bottom: 14vh; text-align: right; color: #fff;
+    font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+    text-shadow: 0 1px 18px rgba(0, 0, 0, 0.35), 0 0 2px rgba(0, 0, 0, 0.25);
+    user-select: none; pointer-events: none; transition: opacity 0.6s;
+  }
+  #time { font-size: clamp(48px, 8.5vmin, 140px); font-weight: 200; letter-spacing: 0.01em; line-height: 1; font-variant-numeric: tabular-nums; }
+  #ampm { font-size: 0.32em; font-weight: 300; margin-left: 0.25em; opacity: 0.85; }
+  #date { font-size: clamp(14px, 1.9vmin, 30px); font-weight: 300; margin-top: 0.5em; opacity: 0.85; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="clock"><div id="time"></div><div id="date"></div></div>
+<script src="/__perch/sdk.js"></script>
+<script src="daylight.js"></script>
+</body>
+</html>

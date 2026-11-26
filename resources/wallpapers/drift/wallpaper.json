@@ -1,0 +1,28 @@
+{
+  "name": "Drift",
+  "author": "Perch",
+  "description": "Slow, silky colour fields folding into one another.",
+  "version": "1.0.0",
+  "type": "shader",
+  "entry": "drift.glsl",
+  "preview": "preview.png",
+  "audio": false,
+  "properties": {
+    "palette": {
+      "type": "select",
+      "label": "Palette",
+      "default": "dusk",
+      "options": [
+        { "value": "dusk", "label": "Dusk" },
+        { "value": "lagoon", "label": "Lagoon" },
+        { "value": "ember", "label": "Ember" },
+        { "value": "moss", "label": "Moss" },
+        { "value": "graphite", "label": "Graphite" }
+      ]
+    },
+    "speed": { "type": "slider", "label": "Speed", "default": 1, "min": 0, "max": 4, "step": 0.05 },
+    "scale": { "type": "slider", "label": "Scale", "default": 1, "min": 0.4, "max": 2.5, "step": 0.05 },
+    "sheen": { "type": "slider", "label": "Sheen", "default": 0.8, "min": 0, "max": 1, "step": 0.05 },
+    "grain": { "type": "bool", "label": "Film grain", "default": false }
+  }
+}

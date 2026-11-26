@@ -1,0 +1,8 @@
+{
+  "name": "Pip",
+  "author": "Perch",
+  "description": "A small, round songbird who likes a good perch.",
+  "kind": "procedural",
+  "renderer": "bird",
+  "preview": "preview.png"
+}

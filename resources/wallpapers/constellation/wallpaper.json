@@ -1,0 +1,30 @@
+{
+  "name": "Constellation",
+  "author": "Perch",
+  "description": "Drifting stars that link into constellations, follow or flee your cursor, and scatter when you click.",
+  "version": "1.0.0",
+  "type": "web",
+  "entry": "index.html",
+  "preview": "preview.png",
+  "audio": false,
+  "properties": {
+    "cursor": {
+      "type": "select",
+      "label": "Cursor",
+      "default": "attract",
+      "options": [
+        { "value": "attract", "label": "Attract" },
+        { "value": "repel", "label": "Repel" },
+        { "value": "off", "label": "Ignore" }
+      ]
+    },
+    "clickBurst": { "type": "bool", "label": "Burst on click", "default": true },
+    "density": { "type": "slider", "label": "Stars per megapixel", "default": 70, "min": 15, "max": 200, "step": 5 },
+    "linkDistance": { "type": "slider", "label": "Link distance", "default": 150, "min": 60, "max": 260, "step": 5 },
+    "speed": { "type": "slider", "label": "Speed", "default": 1, "min": 0, "max": 4, "step": 0.1 },
+    "starColor": { "type": "color", "label": "Star colour", "default": "#dce8ff" },
+    "lineColor": { "type": "color", "label": "Line colour", "default": "#7d97ff" },
+    "bgTop": { "type": "color", "label": "Background top", "default": "#060914" },
+    "bgBottom": { "type": "color", "label": "Background bottom", "default": "#16102c" }
+  }
+}
